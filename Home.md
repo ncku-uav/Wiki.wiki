@@ -9,6 +9,7 @@
 ## Ideas
 
 ## Notes
+[簡單複材加工筆記](https://github.com/ncku-uav/Wiki/wiki/%E7%B0%A1%E5%96%AE%E8%A4%87%E6%9D%90%E5%8A%A0%E5%B7%A5%E7%AD%86%E8%A8%98)
 
 ## Reference links
 [QGroundControl Guide](https://docs.qgroundcontrol.com/en/)
