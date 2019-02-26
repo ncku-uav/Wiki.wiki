@@ -9,3 +9,4 @@
 ## Ideas
 
 ## Reference links
+[QGroundControl Guide](https://docs.qgroundcontrol.com/en/)
