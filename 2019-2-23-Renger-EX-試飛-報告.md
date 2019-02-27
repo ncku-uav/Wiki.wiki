@@ -117,8 +117,8 @@
 1. **裝上空速計**，因為精確的飛控需要正確的空速資訊，而GPS只能提供地速資訊，在風大的情況下，空速和地速將相差許多，引響飛控精確度
 2. **跑到滑行指令新增**，使飛機以適當的加速度到達可升空速度再升空。
 ### 方案
-* **選擇RunWayTakeoff** **mode** --> RWTO_TKOFF 參數=1(true)  [Takeoff mode詳解](https://docs.px4.io/en/flight_modes/takeoff.html)
-* **可加上ChangeSpeed Command**
+* **選擇RunWayTakeoff** **mode** --> RWTO_TKOFF 參數=1(true) -- [Takeoff mode詳解](https://docs.px4.io/en/flight_modes/takeoff.html)
+* **可加上ChangeSpeed Command(使用Control command)**
 3. 裝上電腦 (?
 4. (其他)
 
