@@ -18,4 +18,3 @@
 ## Reference links
 [QGroundControl Guide](https://docs.qgroundcontrol.com/en/)
 
-[Custom Mission Commands Guide](https://dev.qgroundcontrol.com/en/file_formats/plan.html#mission)
