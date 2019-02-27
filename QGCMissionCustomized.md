@@ -6,7 +6,7 @@
 ## 運作介紹
 ### Simple Mission Item
 每一個小物件各代表一個 MAVLink MISSION_ITEM 指令參數
-## Reference
+## 相關連結
 [Plan File Format](https://dev.qgroundcontrol.com/en/file_formats/plan.html)
 
 [MAVLink 指令庫](https://mavlink.io/en/messages/common.html)
