@@ -11,7 +11,7 @@
 
 [2019/2/23 Renger EX 試飛 報告](https://github.com/ncku-uav/Wiki/wiki/2019-2-23-Renger-EX-%E8%A9%A6%E9%A3%9B-%E5%A0%B1%E5%91%8A)
 ## Ideas
-
+[Flaps 結構(Youtube link)](https://www.youtube.com/watch?v=EIkeX-EFOfk)
 ## Notes
 [簡單複材加工筆記](https://github.com/ncku-uav/Wiki/wiki/%E7%B0%A1%E5%96%AE%E8%A4%87%E6%9D%90%E5%8A%A0%E5%B7%A5%E7%AD%86%E8%A8%98)
 
