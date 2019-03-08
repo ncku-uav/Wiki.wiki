@@ -8,7 +8,7 @@
 
 [Mission 自定義](https://github.com/ncku-uav/Wiki/wiki/QGCMission%E8%87%AA%E5%AE%9A%E7%BE%A9)
 
-[QGC]（https://github.com/ncku-uav/Wiki.wiki.git）
+[Qground Control 航路規劃]（https://github.com/ncku-uav/Wiki/wiki/Qground-Control-航路規劃）
 ### 報告
 
 [2019/2/23 Renger EX 試飛 報告](https://github.com/ncku-uav/Wiki/wiki/2019-2-23-Renger-EX-%E8%A9%A6%E9%A3%9B-%E5%A0%B1%E5%91%8A)
