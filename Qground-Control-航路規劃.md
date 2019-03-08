@@ -5,4 +5,6 @@
 2.Gazebo模擬：做完本教程，先開啟gazebo並放入一架飛機，之後直接start mission滑開，那模擬的飛機會在gazebo中的世界飛您於QGC設定的航路
 
 開啟您的QGC
-找到左上角
+點選左上角這個選項進入航路規劃
+https://imgur.com/gallery/NFRiPfo
+
