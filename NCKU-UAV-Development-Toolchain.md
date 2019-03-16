@@ -92,6 +92,6 @@ make px4_sitl gazebo_plane
 ```
 基本格式為:
 ```
-make px4_sitl gazebo_[models_name]
+make px4_sitl gazebo_[worlds_name]
 ```
-在~/src/Firmware/Tools/sitl_gazebo/models中，可以查看可以使用的models。
+在~/src/Firmware/Tools/sitl_gazebo/worlds中，可以查看可以使用的模型。
