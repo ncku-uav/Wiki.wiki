@@ -8,10 +8,9 @@
 
 * 進入Firmware/src/examples資料夾
 * 新增一apps資料夾，本教程中以my_folder為例
+![my_folder](https://i.imgur.com/097i9SY.jpg)
 
 ## Step 2
-
-![my_folder](https://i.imgur.com/097i9SY.jpg)
 
 * 進入 my_folder
 * 建立 CmakeList.txt 和 .c（my_simple_test) 
@@ -55,6 +54,7 @@
 
 ![help list](https://i.imgur.com/cfU8FYV.jpg)
 
+![start](https://i.imgur.com/bWrC460.jpg?1)
 
 
 
