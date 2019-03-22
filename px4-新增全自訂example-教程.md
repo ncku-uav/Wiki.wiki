@@ -47,8 +47,8 @@
 * 進入Firmware/build/px4_sitl_default/platforms/posix
 * 編輯 apps.cpp 
 
-尋找一大串apps[] = main; 格式的地方，新增一行 apps["自訂義名稱（my_test_app)"] = 主程式名稱(my_test_main) ;
-![build_c](https://i.imgur.com/ieKAYLr.jpg)
+尋找一大串apps[] = main; 格式的地方，新增一行 apps["主程式名稱（不包含_main)"] = 主程式名稱(my_test_main) ;
+![build_c](https://i.imgur.com/dqYZD8V.jpg?1)
 
 # 完成
 
@@ -60,6 +60,7 @@
 
 ![help list](https://i.imgur.com/cfU8FYV.jpg)
 
+執行
 ![start](https://i.imgur.com/bWrC460.jpg?1)
 
 
