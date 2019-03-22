@@ -9,7 +9,7 @@
 * 進入Firmware/src/examples資料夾
 * 新增一apps資料夾，本教程中以my_folder為例
 
-![1](https://ibb.co/Mp0qgG1)
+![1](https://drive.google.com/file/d/1hi88TcIPuWPmvAiYg9xeXQRFAmdixhV1/view?usp=sharing)
 
 # Reference
 
