@@ -1,6 +1,6 @@
 # 教程目標：
 
-  執行 make px4_sitl_default gazebo_plane 後，於help list 可顯示自定義名稱之Apps
+  執行 make px4_sitl_default gazebo_plane 後，於help list 可顯示自定義名稱之Apps且能執行。
 
 # 開始
 
