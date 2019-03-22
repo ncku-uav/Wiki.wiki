@@ -25,6 +25,9 @@
 
 ### CmakeList.txt 內容範例
 
+格式：
+    MAIN 主程式名稱（為包含_main）
+    SRCS 主程式檔名(.c)
 (MODULE 參數目前未知效果)
 ![CmakeList.txt_content](https://i.imgur.com/eKmbPpG.jpg?1)
 
