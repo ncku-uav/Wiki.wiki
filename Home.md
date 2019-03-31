@@ -10,6 +10,8 @@
 
 [Qground Control 航路規劃](https://github.com/ncku-uav/Wiki/wiki/Qground-Control-航路規劃)
 
+[Model of plane in sitl_gazebo](https://github.com/ncku-uav/Wiki/wiki/Model-of-plane-in-sitl_gazebo)
+
 [Firmware src classification](https://github.com/ncku-uav/Wiki/wiki/Firmware-Src-Classification)
 
 [px4 example app 全自定教程](https://github.com/ncku-uav/Wiki/wiki/px4-%E6%96%B0%E5%A2%9E%E5%85%A8%E8%87%AA%E8%A8%82example-%E6%95%99%E7%A8%8B)
