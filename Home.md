@@ -27,3 +27,5 @@
 [QGroundControl Guide](https://docs.qgroundcontrol.com/en/)
 
 [PX4 Development Guide](https://dev.px4.io/en/)
+
+[Firmware-Doxygen](https://px4.github.io/Firmware-Doxygen/index.html)
