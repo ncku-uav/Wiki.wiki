@@ -26,5 +26,3 @@ Q1.catkin_make 和 catkin_build差別？
 
 Ans:兩個互不認，若先catkin_build後，用catkin_make會有衝突，改用catkin_make_isolated 會多創東西，像是build_isolated、devel_isolated
 、logs_isolated等等的資料夾
-
-！[Cmake_list](https://i.imgur.com/097i9SY.jpg)
