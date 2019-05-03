@@ -6,7 +6,7 @@
 
 開啟您的QGC
 點選左上角這個選項進入航路規劃
-![一](https://imgur.com/gallery/NFRiPfo)
+![QGC](https://i.imgur.com/dfpZKb0.jpg)
 
 
 待續....
