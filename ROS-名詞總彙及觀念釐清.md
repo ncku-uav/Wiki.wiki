@@ -1,3 +1,11 @@
+**<前言>**
+
+去家目錄，按Crtl+h，把隱藏檔弄出來。打開”.bashrc”，拉到最後一行，加入以下這段
+
+**source ~/catkin_ws/devel/setup.bash**
+
+如此以來就不用每次在終端機source囉～
+
 **<ROS 資料夾結構>**
 
 1.**/opt/ros** ==>在root裡面，東西不太能改，載東西要靠**sudo apt-get** 
