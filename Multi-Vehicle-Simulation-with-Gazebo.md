@@ -16,7 +16,7 @@ Requirement(請直接參見以上網址）:
 
 **cd ~/src/Firmware**
 
-**https://dev.px4.io/en/simulation/multi-vehicle-simulation.html**   \\更新子模組
+**git submodule update --init --recursive**   \\更新子模組
 
 **make posix_sitl_default**
 
