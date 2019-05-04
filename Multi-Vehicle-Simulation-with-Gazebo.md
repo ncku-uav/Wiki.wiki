@@ -30,7 +30,9 @@ Requirement(請直接參見以上網址）:
 
 沒錯，這時候可以看到終端機開了三個PX4_SITL，Gazebo裡出現了三台iris
 
-<疑難排解>
+![1](https://i.imgur.com/neDqskF.jpg)
+
+**<疑難排解>**
 
 1.若您做到了最後一行出現了這個
 
