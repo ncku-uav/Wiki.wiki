@@ -40,7 +40,7 @@ Requirement(請直接參見以上網址）:
 
 (1)去cd到您catkin_ws的位置，輸入**catkin_make**。此時若出現這個
 
-![2]（https://i.imgur.com/aVE7aJj.jpg）
+![2](https://i.imgur.com/aVE7aJj.jpg）
 
 請到catkin_ws裡資料夾名後面有“_isolated”的資料夾拉出去（自己備份）然後回到終端機改用**catkin_build**
 
