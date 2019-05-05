@@ -28,9 +28,18 @@
 
 **rostopic list** ==> 看看有哪些topic在運作
 
+**catkin_make** ==>在catkin_ws裡的編譯指令
+
+**pwd** ==>輸出當前工作目錄
+
 **<Q&A>**
 
 Q1.catkin_make 和 catkin_build差別？
 
 Ans:兩個互不認，若先catkin_build後，用catkin_make會有衝突，改用catkin_make_isolated 會多創東西，像是build_isolated、devel_isolated
 、logs_isolated等等的資料夾
+
+Q2.catkin 和 rosbuild?
+
+Ans:http://wiki.ros.org/catkin_or_rosbuild
+
