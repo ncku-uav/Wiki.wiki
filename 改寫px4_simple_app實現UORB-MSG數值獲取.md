@@ -52,4 +52,3 @@ int px4_simple_app_main(int argc, char *argv[]){
 # 問題
 
 * while(PX4_OK)不能用 
-* 數值都不變，不知道哪裡錯了
