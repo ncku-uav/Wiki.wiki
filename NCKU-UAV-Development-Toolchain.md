@@ -12,11 +12,11 @@ chmod +x ./QGroundControl.AppImage
 ./QGroundControl.AppImage
 ```
 ## Gazebo with ROS
-* **Download the [ubuntu_sim_ros_gazebo.sh.](https://raw.githubusercontent.com/PX4/Devguide/master/build_scripts/ubuntu_sim_ros_gazebo.sh)**
+* **Download the [ubuntu_sim_ros_gazebo.sh.](https://raw.githubusercontent.com/PX4/Devguide/v1.9.0/build_scripts/ubuntu_sim_ros_melodic.sh)**
 You can find ubuntu_sim_ros_gazebo.sh on https://dev.px4.io/en/setup/dev_env_linux.html#jmavsimgazebo-simulation
 * **Souce the file with the command:**
 ```
-source ubuntu_sim_ros_gazebo.sh
+source ubuntu_sim_ros_melodic.sh
 ```
 *install:*
 ---*Common dependencies libraries and tools as defined in `ubuntusimcommondeps.sh`*
