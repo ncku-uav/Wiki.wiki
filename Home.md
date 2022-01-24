@@ -6,6 +6,7 @@
 ### 歷史企劃
 [ARTag Landing Project(未完成)](https://hackmd.io/pHDBaUNYTb-Wmg2Sx7drww?view)
 ### 開發
+[PX4 sitl & Gazebo modeling guide](https://hackmd.io/@MNBQyX4XRHOFq1HYSYaoYQ/rknsksoaF)
 [How to add a Teensy driver for px4
 ](https://hackmd.io/Kc0JZCZqRpuI2xLUmuFVfA?view)
 
@@ -14,8 +15,6 @@
 [Mission 自定義](https://github.com/ncku-uav/Wiki/wiki/QGCMission%E8%87%AA%E5%AE%9A%E7%BE%A9)
 
 [Qground Control 航路規劃](https://github.com/ncku-uav/Wiki/wiki/Qground-Control-航路規劃)
-
-[Model of plane in sitl_gazebo](https://github.com/ncku-uav/Wiki/wiki/Model-of-plane-in-sitl_gazebo)
 
 [Firmware src classification](https://github.com/ncku-uav/Wiki/wiki/Firmware-Src-Classification)
 
@@ -29,7 +28,6 @@
 [Flaps 結構(Youtube link)](https://www.youtube.com/watch?v=EIkeX-EFOfk)
 ## Notes
 [簡單複材加工筆記](https://github.com/ncku-uav/Wiki/wiki/%E7%B0%A1%E5%96%AE%E8%A4%87%E6%9D%90%E5%8A%A0%E5%B7%A5%E7%AD%86%E8%A8%98)
-
 ## Reference links
 [QGroundControl Guide](https://docs.qgroundcontrol.com/en/)
 
